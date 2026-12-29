@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Track Admin Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Eco Track</h1>
+    <p>Admin Login</p>
+</header>
+
+<section>
+    <div class="bin-card">
+        <h2>Admin Login</h2>
+
+        <form onsubmit="loginAdmin(event)">
+            <input type="text" id="username"
+                placeholder="Enter username" required>
+
+            <input type="password" id="password"
+                placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p id="loginMessage"></p>
+    </div>
+</section>
+
+<script>
+function loginAdmin(event) {
+    event.preventDefault();
+
+    const username = document.getElementById("username").value;
+    const password = document.getElementById("password").value;
+
+    if (username === "admin" && password === "eco123") {
+        window.location.href = "index.html";
+    } else {
+        document.getElementById("loginMessage").innerText =
+            "Invalid username or password!";
+    }
+}
+</script>
+
+</body>
+</html>

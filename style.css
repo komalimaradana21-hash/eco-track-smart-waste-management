@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f7f0;
+    color: #263b2b;
+}
+
+header {
+    background: #176b3a;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+nav {
+    background: #104e2b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+section {
+    padding: 25px;
+    text-align: center;
+}
+
+.summary, .bins-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card, .bin-card {
+    background: white;
+    padding: 20px;
+    width: 230px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #cccccc;
+}
+
+.card h2 {
+    color: #168044;
+    font-size: 30px;
+}
+
+.bin-card {
+    width: 260px;
+}
+
+.progress {
+    background: #ddd;
+    height: 13px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.fill {
+    height: 100%;
+}
+
+.danger {
+    background: #e53935;
+}
+
+.medium {
+    background: #f4a623;
+}
+
+.low {
+    background: #27ae60;
+}
+
+.danger-text {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+button {
+    background: #168044;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #104e2b;
+}
+
+input {
+    padding: 12px;
+    width: 250px;
+    margin: 15px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+footer {
+    background: #104e2b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    .card, .bin-card {
+        width: 90%;
+    }
+}

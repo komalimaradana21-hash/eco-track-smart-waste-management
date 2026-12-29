@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Track - Smart Waste Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🌱 Eco Track</h1>
+    <p>Smart Waste Management Monitoring System</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#bins">Dustbin Monitoring</a>
+    <a href="#collection">Collection</a>
+</nav>
+
+<section id="dashboard">
+    <h2>Waste Monitoring Dashboard</h2>
+
+    <div class="summary">
+        <div class="card">
+            <h3>Total Dustbins</h3>
+            <h2>50</h2>
+        </div>
+
+        <div class="card">
+            <h3>Full Bins</h3>
+            <h2 id="fullCount">2</h2>
+        </div>
+
+        <div class="card">
+            <h3>Available Bins</h3>
+            <h2 id="availableCount">48</h2>
+        </div>
+    </div>
+</section>
+
+<section id="bins">
+    <h2>Dustbin Monitoring</h2>
+
+    <input type="text" id="search"
+    placeholder="Search dustbin location..."
+    oninput="searchBins()">
+
+    <div class="bins-container" id="binList">
+
+        <div class="bin-card">
+            <h3>Dustbin 01</h3>
+            <p>Location: College Campus</p>
+            <p>Fill Level: 95%</p>
+            <div class="progress">
+                <div class="fill danger" style="width:95%"></div>
+            </div>
+            <p class="status danger-text">FULL - Collection Needed</p>
+            <button onclick="collectWaste(this)">Collect Waste</button>
+        </div>
+
+        <div class="bin-card">
+            <h3>Dustbin 02</h3>
+            <p>Location: Main Road</p>
+            <p>Fill Level: 45%</p>
+            <div class="progress">
+                <div class="fill medium" style="width:45%"></div>
+            </div>
+            <p class="status">MEDIUM</p>
+        </div>
+
+        <div class="bin-card">
+            <h3>Dustbin 03</h3>
+            <p>Location: Park Area</p>
+            <p>Fill Level: 20%</p>
+            <div class="progress">
+                <div class="fill low" style="width:20%"></div>
+            </div>
+            <p class="status">LOW</p>
+        </div>
+
+        <div class="bin-card">
+            <h3>Dustbin 04</h3>
+            <p>Location: Bus Stop</p>
+            <p>Fill Level: 90%</p>
+            <div class="progress">
+                <div class="fill danger" style="width:90%"></div>
+            </div>
+            <p class="status danger-text">FULL - Collection Needed</p>
+            <button onclick="collectWaste(this)">Collect Waste</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="collection">
+    <h2>Waste Collection Management</h2>
+    <p id="collectionMessage">
+        Collection status will appear here.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Eco Track | Smart and Clean Environment</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
